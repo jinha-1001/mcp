@@ -1,0 +1,6 @@
+flask
+gunicorn
+requests
+gspread
+google-auth
+python-dotenv
